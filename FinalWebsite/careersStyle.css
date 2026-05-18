@@ -1,0 +1,680 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    align-content: center;
+}
+
+/* Navigation Bar */
+#sec1 .navbar ul{
+    list-style-type: none;
+    background-color: #83C75F;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+#sec1 .navbar a{
+    color: black;
+    text-decoration: none;
+    padding: 25px;
+    display: block;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-left: 30px;
+}
+#sec1 .navbar a:hover{
+    background-color: hsl(99, 48%, 48%);
+}
+#sec1 .navbar li{
+    float: left;
+}
+
+/* Section 1 */
+#heroWHOLE{
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+    margin-top: 60px;
+}
+#sec1{
+    background-color: #B7F093;
+    height: 350px;
+    overflow: hidden;
+}
+#heroWHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 4em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 2 */
+
+#sec2{
+    background-color: #B7F093;
+    height: 650px;
+    overflow: hidden;
+}
+#sec2 #sec2WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec2WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.3em;
+    font-weight: 500;
+}
+
+/* Section 3 */
+
+#sec3{
+    background-color: #EAC580;
+    height: 190px;
+    overflow: hidden
+}
+#sec3 #sec3WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec3WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 4 */
+
+#sec4{
+    background-color: #EAC580;
+    height: 1100px;
+    overflow: hidden;
+}
+#sec4 #sec4WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec4 #sec4WHOLE #box1{
+    background-color: white;
+    width: 500px;
+    height: 900px;
+    border-radius: 40px;
+    margin-top: 50px;
+}
+#sec4 #sec4WHOLE #box1 #alex{
+    width: 400px;
+    height: 300px;
+    border-radius: 30px;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+#sec4WHOLE #box1 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4WHOLE #box1 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4 #sec4WHOLE #box2{
+    background-color: white;
+    width: 500px;
+    height: 900px;
+    border-radius: 30px;
+
+}
+#sec4 #sec4WHOLE #box2 #sam{
+    width: 400px;
+    height: 300px;
+    border-radius: 40px;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+#sec4WHOLE #box2 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4WHOLE #box2 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4 #sec4WHOLE #box3{
+    background-color: white;
+    width: 500px;
+    height: 900px;
+    border-radius: 40px;
+}
+#sec4 #sec4WHOLE #box3 #jordan{
+    width: 400px;
+    height: 300px;
+    border-radius: 40px;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+#sec4WHOLE #box3 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4WHOLE #box3 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec4WHOLE #box2{
+    float:left;
+}
+
+
+/* Section 5 */
+
+#sec5{
+    background-color: #EAC580;
+    height: 200px;
+    overflow: hidden;
+}
+#sec5 #sec5WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec5WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 6 */
+
+#sec6{
+    background-color: #EAC580;
+    height: 1100px;
+    overflow: hidden;
+}
+#sec6 #sec6WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec6 #sec6WHOLE #boxWHOLE{
+    background-color: white;
+    width: 1700px;
+    height: 1000px;
+    border-radius: 40px;
+}
+#sec6 #sec6WHOLE #box1{
+    background-color: #DF9797;
+    width: 500px;
+    height: 900px;
+    border-radius: 40px;
+}
+#sec6 #sec6WHOLE #box1 #frontend{
+    width: 400px;
+    height: 300px;
+    border-radius: 30px;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+#sec6WHOLE #box1 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec6WHOLE #box1 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: left;
+    margin-left: 60px;
+}
+#sec6 #sec6WHOLE #box2{
+    background-color: #F2B34E;
+    width: 500px;
+    height: 900px;
+    border-radius: 40px;
+}
+#sec6 #sec6WHOLE #box2 #backend{
+    width: 400px;
+    height: 300px;
+    border-radius: 30px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+#sec6WHOLE #box2 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 30px;
+}
+#sec6WHOLE #box2 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: left;
+    margin-left: 60px;
+}
+#sec6 #sec6WHOLE #box3{
+    background-color: #A8FB7B;
+    width: 500px;
+    height: 900px;
+    border-radius: 40px;
+}
+#sec6 #sec6WHOLE #box3 #fullstack{
+    width: 400px;
+    height: 300px;
+    border-radius: 40px;
+    margin-left: 50px;
+    margin-top: 50px;
+}
+#sec6WHOLE #box3 #title{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.7em;
+    font-weight: 800;
+    text-align: center;
+    margin-right: 20px;
+}
+#sec6WHOLE #box3 #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: left;
+    margin-left: 60px;
+}
+#sec6WHOLE #box1, #box2, #box3{
+    float:left;
+    margin-top: 50px;
+    margin-left: 50px;
+    
+}
+
+/* Section 7 */
+
+#sec7{
+    background-color: #ABD4CD;
+    height: 200px;
+    overflow: hidden;
+}
+#sec7 #sec7WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec7WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 8 */
+
+#sec8{
+    background-color: #ABD4CD;
+    height: 300px;
+    overflow: hidden;
+}
+#sec8 #sec8WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec8WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2em;
+    font-weight: 700;
+    text-align: left;
+}
+
+/* Section 9 */
+
+#sec9{
+    background-color: #ABD4CD;
+    height: 400px;
+    overflow: hidden;
+}
+#sec9 #sec9WHOLE{
+    display: flex;
+    justify-content: center;
+}
+
+#sec9WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-align: left;
+}
+#sec9 #sec9WHOLE #img1{
+    width: 600px;
+    height: 320px;
+    border-radius: 30px;
+}
+#sec9WHOLE #img1, box, p{
+    margin-left: 40px;
+}
+#sec9WHOLE box{
+    background-color: #E6E5FF;
+    width: 700px;
+    height: 350px;
+    border-radius: 40px;
+}
+
+/* Section 10 */
+
+#sec10{
+    background-color: #ABD4CD;
+    height: 400px;
+    overflow: hidden;
+}
+#sec10 #sec10WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec10WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-align: left;
+}
+#sec10 #sec10WHOLE #img1{
+    width: 600px;
+    height: 320px;
+    border-radius: 30px;
+}
+#sec10WHOLE #img1, box, p{
+    margin-left: 40px;
+}
+#sec10WHOLE box{
+    background-color: #E3FFDE;
+    width: 700px;
+    height: 270px;
+    border-radius: 40px;
+}
+
+/* Section 11 */
+
+#sec11{
+    background-color: #ABD4CD;
+    height: 400px;
+    overflow: hidden;
+}
+#sec11 #sec11WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec11WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-align: left;
+}
+#sec11 #sec11WHOLE #img1{
+    width: 600px;
+    height: 320px;
+    border-radius: 30px;
+}
+#sec11WHOLE #img1, box, p{
+    margin-left: 80px;
+}
+#sec11WHOLE box{
+    background-color: #E6E5FF;
+    width: 700px;
+    height: 250px;
+    border-radius: 40px;
+}
+
+/* Section 12 */
+
+#sec12{
+    background-color: #ABD4CD;
+    height: 400px;
+    overflow: hidden;
+}
+#sec12 #sec12WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec12WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.8em;
+    font-weight: 700;
+    text-align: left;
+}
+#sec12 #sec12WHOLE #img1{
+    width: 600px;
+    height: 320px;
+    border-radius: 30px;
+}
+#sec12WHOLE #img1, box, p{
+    margin-left: 40px;
+}
+#sec12WHOLE box{
+    background-color: #E3FFDE;
+    width: 700px;
+    height: 270px;
+    border-radius: 40px;
+}
+
+/* Section 13 */
+
+#sec13{
+    background-color: #90D99B;
+    height: 180px;
+    overflow: hidden;
+}
+#sec13 #sec13WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec13WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 14 */
+
+#sec14{
+    background-color: #90D99B;
+    height: 900px;
+    overflow: hidden;
+}
+#sec14 #sec14WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec14WHOLE box{
+    width: 1200px;
+    height: 800px;
+    background-color: #8D8888;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+}
+#sec14WHOLE form{
+    margin-top: 45px;
+    font-family: 'Satoshi', sans-serif;
+}
+#sec14WHOLE form label{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    font-weight: 700;
+    text-align: left;
+    color: rgb(7, 6, 6);
+}
+#sec14WHOLE form #name, #mail, #pos, #cv{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    text-align: left;
+    width: 1100px;
+    height: 50px;
+}
+#sec14WHOLE form #msg{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.5em;
+    text-align: left;
+    width: 1100px;
+    height: 90px;
+}
+#sec14WHOLE form #submit{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.1em;
+    text-align: center;
+    width: 120px;
+    height: 60px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: #84A4DE;
+}
+#sec14WHOLE form #submit:hover{
+    background-color:hsl(219, 58%, 59%);
+    cursor: pointer;
+}
+
+#sec14WHOLE form #reset{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 1.1em;
+    text-align: center;
+    width: 120px;
+    height: 60px;
+    padding: 15px;
+    border-radius: 15px;
+    background-color: #84de8c;
+}
+#sec14WHOLE form #reset:hover{
+    background-color:hsl(125, 58%, 59%);
+    cursor: pointer;
+}
+/* FOOTER */
+
+#CTA{
+    background-color: #E9DDC6;
+    height: 350px;
+}
+#CTA #CTAwhole{
+    display: flex;
+    justify-content: center;
+}
+#CTA button{
+    background-color: #D09E9E;
+    padding: 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 900;
+    font-size: 1.2em;
+}
+#CTA button:hover{
+    background-color: hsl(0, 35%, 62%);
+    cursor: pointer;
+}
+#CTA p{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+}
+#CTA button a{
+    text-decoration: none;
+    color:hsl(0, 0%, 9%);
+}
+#foot1{
+    background-color: #9596CF;
+    height: 600px;
+}
+#footerIMG{
+    width: 400px;
+}
+#foot1 #foot1WHOLE #text{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    margin-right: 50px;
+}
+#foot1 #br, #se, #co{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+}
+#foot1 #bro, #ser, #con{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    text-decoration: none;
+}
+#foot1 #br, #se, #co{
+    font-size: 2em;
+    font-weight: 700;
+}
+#foot1 div #serv, #cont, #brow, #text{
+    float: left;
+    margin: 15px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: 1.6em;
+}
+#foot1 div a{
+    text-decoration: none;
+    color:#ffffff;
+}
+#foot1 div a:hover{
+    color:rgb(255, 252, 87);
+}
+#foot1 div #serv, #brow, #cont{
+    margin-top: 150px;
+}
+#foot1 #foot1WHOLE{
+    display: flex;
+    justify-content: center;
+}
+
+#foot2{
+    display: block;
+    background-color: #464658;
+    height: 100%;
+    overflow: hidden;
+}
+#foot2 #copyright a{
+    display: flex;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 17px;
+    font-family: 'Satoshi', sans-serif;
+    float: left;
+    justify-content: space-between;
+}
+#foot2 #copyright a:hover{
+    color:beige;
+}
+#foot2 #copyright{
+    justify-content: space-around;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+}

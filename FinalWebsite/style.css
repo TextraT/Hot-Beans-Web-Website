@@ -1,0 +1,305 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    align-content: center;
+}
+
+/* Navigation Bar */
+#sec1 .navbar ul{
+    list-style-type: none;
+    background-color: #DF7272;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+#sec1 .navbar a{
+    color: black;
+    text-decoration: none;
+    padding: 25px;
+    display: block;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-left: 30px;
+}
+#sec1 .navbar a:hover{
+    background-color: hsl(0, 63%, 56%);
+}
+#sec1 .navbar li{
+    float: left;
+}
+
+/* Section 1 */
+#hero{
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 3em;
+    float: left;
+}
+#hero2{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2.7em;
+    float: left;
+    margin-left: 300px;
+    margin-top: 130px;
+}
+#heroWHOLE{
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+    margin-top: 60px;
+}
+
+#sec1{
+    background-color: #D09E9E;
+    height: 950px;
+    overflow: hidden;
+}
+
+/* Section 2 */
+
+#sec2 #box1 img{
+    width: 85%;
+    height: 40%;
+    padding: 15px;
+    border-radius: 20px;
+    margin-left: 6%;
+    margin-top: 20%;
+}
+#sec2 #box1 button{
+    background-color: aquamarine;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 900;
+    font-size: 1.5em;
+    margin-top: 5%;
+    margin-left: 32%;
+}
+#sec2 #box2 button{
+    background-color: aquamarine;
+    padding: 15px;
+    border-radius: 20px;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 900;
+    font-size: 1.5em;
+    margin-top: 5%;
+    margin-left: 32%;
+}
+#sec2 #box1 a, #box2 a{
+    text-decoration: none;
+    color:#000000;
+}
+#sec2 #box1 button:hover{
+    background-color: hsl(160, 100%, 65%);
+    cursor: pointer;
+}
+#sec2 #box2 button:hover{
+    background-color: hsl(160, 100%, 65%);
+    cursor: pointer;
+}
+#sec2 #box2 img{
+    width: 85%;
+    height: 40%;
+    padding: 15px;
+    border-radius: 20px;
+    margin-left: 6%;
+    margin-top: 20%;
+}
+#sec2 #box1 #title1{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+}
+#sec2 #box2 #title2{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+}
+#sec2 #box1 #para1{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 500;
+}
+#sec2 #box2 #para2{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 500;
+}
+#sec2 #box1{
+    width: 500px;
+    height: 800px;
+    background-color: #D9D9D9;
+    box-shadow: 3px 3px 5px;
+    border-radius: 6px;
+    float: left;
+    margin-top: 50px;
+}
+#sec2 #box2{
+    width: 500px;
+    height: 800px;
+    background-color: #D9D9D9;
+    box-shadow: 3px 3px 5px;
+    border-radius: 6px;
+    float: left;
+    margin-left: 7%;
+    margin-top: 50px;
+}
+#sec2{
+    background-color: #9FD990;
+    height: 950px;
+    overflow: hidden;
+}
+#sec2 #sec2WHOLE{
+    display: flex;
+    justify-content: center;
+}
+
+/* Section 3 */
+#sec3{
+    background-color: #EAC580;
+    height: 950px;
+    overflow: hidden
+}
+#formBox{
+    width: 650px;
+    height: 800px;
+    background-color: #C484EF;
+    box-shadow: 3px 3px 5px;
+    border-radius: 6px;
+    float: right;
+    margin-top: 30px;
+    margin-left: 200px;
+}
+#formBox p{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2.5em;
+}
+label{
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 400;
+    font-size: 2em;
+}
+input{
+    font-family: 'Satoshi', sans-serif;
+}
+#mail{
+    width: 250px;
+    font-size: 1.1em
+}
+form{
+    padding: 16px;
+}
+#submit, #reset{
+    padding: 5px;
+    margin-left: 75%;
+    width: 150px;
+    font-size: 1.1em;
+}
+#promo{
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2.3em;
+    text-align: center;
+    margin-top: 230px;
+    background-color: #9AB1EB;
+    display: inline-block;
+    border-radius: 10px;
+    box-shadow: 3px 3px 5px;
+    padding: 30px;
+}
+#sec3 #sec3WHOLE{
+    display: flex;
+    justify-content: center;
+}
+/* FOOTER */
+
+#foot1{
+    background-color: #9596CF;
+    height: 600px;
+}
+#footerIMG{
+    width: 400px;
+}
+#foot1 #foot1WHOLE #text{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    margin-right: 50px;
+}
+#foot1 #br, #se, #co{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+}
+#foot1 #bro, #ser, #con{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    text-decoration: none;
+}
+#foot1 #br, #se, #co{
+    font-size: 2em;
+    font-weight: 700;
+}
+#foot1 div #serv, #cont, #brow, #text{
+    float: left;
+    margin: 15px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: 1.6em;
+}
+#foot1 div a{
+    text-decoration: none;
+    color:#ffffff;
+}
+#foot1 div a:hover{
+    color:rgb(255, 252, 87);
+}
+#foot1 div #serv, #brow, #cont{
+    margin-top: 150px;
+}
+#foot1 #foot1WHOLE{
+    display: flex;
+    justify-content: center;
+}
+
+#foot2{
+    display: block;
+    background-color: #464658;
+    height: 100%;
+    overflow: hidden;
+}
+#foot2 #copyright a{
+    display: flex;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 17px;
+    font-family: 'Satoshi', sans-serif;
+    float: left;
+    justify-content: space-between;
+}
+#foot2 #copyright a:hover{
+    color:beige;
+}
+#foot2 #copyright{
+    justify-content: space-around;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+}

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://api.fontshare.com/v2/css?f[]=satoshi@400,500,700,900&display=swap" rel="stylesheet"> <!--- FONT -->
+    <script src="https://kit.fontawesome.com/25967cdfce.js" crossorigin="anonymous"></script> <!--- ICONS -->
+    <title>HBWeb</title>
+</head>
+<body>
+<main>
+<div class="container">
+<div id="sec1">
+    <nav class="navbar">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="aboutus.html">About</a></li>
+            <li><a href="services.html">Services</a></li>
+            <li><a href="careers.html">Careers</a></li>
+        </ul>
+    </nav>
+    <div id="heroWHOLE">
+        <p id="hero">Our website offers training <br> second to none. <br> <img id="logo1" src="images/HotBeansWebLogo.png" height="600px"></p>
+        <p id="hero2">From connecting with <br> developers to working on <br> coding. We will give you <br> all the resources you <br> need to maximise your <br> capabilities as a web <br> developer.</p>
+    </div>
+</div>
+<div id="sec2">
+    <div id="sec2WHOLE">
+        <div id="box1">
+            <img src="images/codeStock.png">
+            <p id="title1">Courses</p>
+            <p id="para1">Check out all our courses that range from coding to design.</p>
+            <button><a href="services.html">Learn More</a></button>
+        </div>
+        <div id="box2">
+            <img src="images/desktopStock2.png">
+            <p id="title2">Connections</p>
+            <p id="para2">Connect with other developers with our group LinkedIn.</p>
+            <button><a href="https://www.linkedin.com/company/i-web-developer/" target="_blank">Learn More</a></button>
+        </div>
+    </div>
+</div>
+<div id="sec3">
+    <div id="sec3WHOLE">
+        <script src="index.js"></script>
+        <p id="promo">Check our<br>Newsletter!<br>Get the latest<br>information about<br>the website<br>consisting of:<br>• careers<br> • new projects<br> • latest courses</p>
+        <div id="formBox">
+        <p>Newsletter</p>
+        <form name="validation" action="validation_blank_field.asp"
+            onsubmit="return validateEntry()" method="post">
+            <label for="email">Email:</label>
+            <input name="email" type="email" id="mail"><br><br>
+
+            <label for="policy">I have read and understand the Privacy and Cookies Policy and agree to receive personalised commercial communications from HBWeb via email.</label>
+            <input name="policy" type="radio" id="policy" value="policy"><br>
+            <br>
+            <label for="Sections">Sections:</label><br><br>
+            <label for="careers">Careers</label>
+            <input type="radio" id="careers" value="careers"><br>
+
+            <label for="projects">New Projects</label>
+            <input type="radio" id="projects" value="projects"><br>
+
+            <label for="courses">Latest Courses</label>
+            <input type="radio" id="courses" value="courses"><br>
+
+            <input type="submit" id="submit"><br>
+            <input type="reset" id="reset">
+        </form>
+    </div>
+    </div>
+</div>
+</main>
+<footer>
+<div id="foot1">
+    <div id="foot1WHOLE">
+        <p id="text"><img src="images/HBWebLogoRectangle.png" id="footerIMG"><br> HBWeb <br> <br>Hot Beans Web is a web<br>development company that<br>endeavours to create and<br>support developers to find work<br>and gain experience through<br>our services.</p>
+        <div id="brow">
+            <p id="br">Browse</p>
+            <p id="bro"><a href="index.html">Home</a><br><a href="aboutus.html">About Us</a><br><a href="services.html">Services</a><br><a href="careers.html">Careers</a></p>
+        </div>
+        <div id="serv">
+            <p id="se">Services</p>
+            <p id="ser"><a href="services.html">Intro to JavaScript</a><br><a href="services.html">Database Design</a><br><a href="services.html">HTML & CSS</a><br><a href="services.html">Authentication</a></p>
+        </div>
+        <div id="cont">
+            <p id="co">Contacts</p>
+            <p id="con"><i class="fa-solid fa-map-pin"></i> Henley-on-thames<br><i class="fa-solid fa-envelope"></i> hbweb@gmail.com<br><i class="fa-solid fa-phone"></i> 07865385739</p>
+        </div>
+    </div>
+</div>
+<div id="foot2">
+    <div id="foot2WHOLE">
+        <p id="copyright"><a href="">© Copyright 2026</a><a href="">Accessibility</a><a href="">Privacy Policy</a><a href="">Data Protection Act</a></p>
+    </div>
+</div>
+</div>
+</footer>
+</body>
+</html>

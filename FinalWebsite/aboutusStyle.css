@@ -1,0 +1,304 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    margin: auto;
+    align-content: center;
+}
+
+/* Navigation Bar */
+#sec1 .navbar ul{
+    list-style-type: none;
+    background-color: #6B3092;
+    padding: 0px;
+    margin: 0px;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+}
+#sec1 .navbar a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    padding: 25px;
+    display: block;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 1.4em;
+    margin-left: 30px;
+}
+#sec1 .navbar a:hover{
+    background-color: hsl(276, 51%, 28%);
+}
+#sec1 .navbar li{
+    float: left;
+}
+
+/* Section 1 */
+#heroWHOLE{
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+    margin-top: 60px;
+}
+#heroWHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 4em;
+    font-weight: 800;
+    text-align: center;
+}
+
+#sec1{
+    background-color: #BC9ED0;
+    height: 300px;
+    overflow: hidden;
+}
+
+/* Section 2 */
+
+#sec2{
+    background-color: #BC9ED0;
+    height: 720px;
+    overflow: hidden;
+}
+#sec2 #sec2WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec2WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.3em;
+    font-weight: 500;
+}
+
+/* Section 3 */
+
+#sec3{
+    background-color: #BC9ED0;
+    height: 200px;
+    overflow: hidden;
+}
+#sec3 #sec3WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec3WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 4 */
+
+#sec4{
+    background-color: #BC9ED0;
+    height: 870px;
+    overflow: hidden;
+}
+#sec4 #sec4WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec4WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.1em;
+    font-weight: 500;
+}
+#sec4WHOLE img{
+    width: 700px;
+    height: 600px;
+    border-radius: 30px;
+    margin-left: 70px;
+    margin-top: 50px;
+}
+
+
+/* Section 5 */
+
+#sec5{
+    background-color: #90A7D9;
+    height: 200px;
+    overflow: hidden;
+}
+#sec5 #sec5WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec5WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+/* Section 6 */
+
+#sec6{
+    background-color: #90A7D9;
+    height: 650px;
+    overflow: hidden;
+}
+#sec6 #sec6WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec6WHOLE p{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.3em;
+    font-weight: 500;
+}
+
+/* Section 7 */
+
+#sec7{
+    background-color: #90A7D9;
+    height: 200px;
+    overflow: hidden;
+}
+#sec7 #sec7WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec7WHOLE #title1{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.9em;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* Section 8 */
+
+#sec8{
+    background-color: #90A7D9;
+    height: 850px;
+    overflow: hidden;
+}
+#sec8 #sec8WHOLE{
+    display: flex;
+    justify-content: center;
+}
+#sec8WHOLE img{
+    width: 700px;
+    height: 600px;
+    border-radius: 30px;
+    margin-right: 50px;
+    margin-top: 60px;
+}
+#sec8WHOLE #info{
+    font-family: 'Satoshi', sans-serif;
+    font-size: 2.3em;
+    font-weight: 500;
+}
+
+/* FOOTER */
+
+#CTA{
+    background-color: #E9DDC6;
+    height: 350px;
+}
+#CTA #CTAwhole{
+    display: flex;
+    justify-content: center;
+}
+#CTA button{
+    background-color: #D09E9E;
+    padding: 30px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    text-decoration: none;
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 900;
+    font-size: 1.2em;
+}
+#CTA button:hover{
+    background-color: hsl(0, 35%, 62%);
+    cursor: pointer;
+}
+#CTA p{
+    text-align: center;
+    font-family: 'Satoshi', sans-serif;
+    font-weight: 700;
+    font-size: 2em;
+}
+#CTA button a{
+    text-decoration: none;
+    color:hsl(0, 0%, 9%);
+}
+#foot1{
+    background-color: #9596CF;
+    height: 600px;
+}
+#footerIMG{
+    width: 400px;
+}
+#foot1 #foot1WHOLE #text{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    margin-right: 50px;
+}
+#foot1 #br, #se, #co{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+}
+#foot1 #bro, #ser, #con{
+    color: #ffffff;
+    text-align:left;
+    font-family: 'Satoshi', sans-serif;
+    text-decoration: none;
+}
+#foot1 #br, #se, #co{
+    font-size: 2em;
+    font-weight: 700;
+}
+#foot1 div #serv, #cont, #brow, #text{
+    float: left;
+    margin: 15px;
+    margin-left: 100px;
+    margin-right: 100px;
+    font-size: 1.6em;
+}
+#foot1 div a{
+    text-decoration: none;
+    color:#ffffff;
+}
+#foot1 div a:hover{
+    color:rgb(255, 252, 87);
+}
+#foot1 div #serv, #brow, #cont{
+    margin-top: 150px;
+}
+#foot1 #foot1WHOLE{
+    display: flex;
+    justify-content: center;
+}
+
+#foot2{
+    display: block;
+    background-color: #464658;
+    height: 100%;
+    overflow: hidden;
+}
+#foot2 #copyright a{
+    display: flex;
+    color: #ffffff;
+    text-decoration: none;
+    text-align: center;
+    padding: 17px;
+    font-family: 'Satoshi', sans-serif;
+    float: left;
+    justify-content: space-between;
+}
+#foot2 #copyright a:hover{
+    color:beige;
+}
+#foot2 #copyright{
+    justify-content: space-around;
+    overflow: hidden;
+    display: flex;
+    position: relative;
+}
